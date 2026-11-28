@@ -55,6 +55,8 @@ Enter the following:
 |ip addr |check internet connection, look for ‘enp0s3’, and ip address, something like ‘10.0.2.15’.|
 |ping -c 4 google.com |check if internet works|
 
+Download the .docx guide <a hef="https://drive.google.com/drive/folders/1awBPssiAnnah1ZTO_9xbZDXFaXkG6hIN?usp=sharing">here</a>
+
 
 
 
