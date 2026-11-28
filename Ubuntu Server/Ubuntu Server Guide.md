@@ -1,4 +1,4 @@
-#CREATING AN UBUNTU SERVER
+# CREATING AN UBUNTU SERVER
 1.	Make sure that Virtualization is enabled; press ctrl+shift+esc to Open Task Manager, go to performance and check virtualization
 2.	Download Virtual Box from VirtualBox.Org. Check your OS version and Install.
 3.	Download Ubuntu ISO Server from https://ubuntu.com/download/server
