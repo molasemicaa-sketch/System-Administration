@@ -47,6 +47,7 @@ If you see an option called Unattended Installation, you can disable it for this
 ### go to storage > Controller: IDE > Right click Disk icon containing your ISO file> Remove 
 ## 9.Run machine again and it shall bring you to log-in screen, enter credentials. YOU MUST SEE A SUCCESS SCREEN
 ## 10. enter these commands:
+
      |COMMANDS|Purpose|
     |sudo apt update |update packages|
     |sudo apt upgrade |upgrade packages|
