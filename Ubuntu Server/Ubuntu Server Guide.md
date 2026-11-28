@@ -46,7 +46,8 @@ If you see an option called Unattended Installation, you can disable it for this
      EJECT THE ISO FILE! Shut down VM first, open VM manager, select UBUNTU-SERVER-01, Click Settings, Select Storage, Under IDE controller, select the UBUNTU ISO, click the small CD icon and remove. If you don’t see ISO there, it auto ejected and that’s okay.
 ### go to storage > Controller: IDE > Right click Disk icon containing your ISO file> Remove 
 ## 9.Run machine again and it shall bring you to log-in screen, enter credentials. YOU MUST SEE A SUCCESS SCREEN
-## 10. enter these commands:
+## 10. Update Configuarations
+Enter the following:
 |COMMANDS|Purpose|
 |sudo apt update |update packages||sudo apt upgrade |upgrade packages|
 |lsb_release -a    |Check your linux version|
