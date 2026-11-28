@@ -49,6 +49,7 @@ If you see an option called Unattended Installation, you can disable it for this
 ## 10. Update Configuarations
 Enter the following:
 |COMMANDS|Purpose|
+|-----------|------------|
 |sudo apt update |update packages||sudo apt upgrade |upgrade packages|
 |lsb_release -a    |Check your linux version|
 |ip addr |check internet connection, look for ‘enp0s3’, and ip address, something like ‘10.0.2.15’.|
