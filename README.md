@@ -1,2 +1,2 @@
 # System-Administration
-## <a href="Ubuntu Server/Ubuntu Server Guide.md"> 1. Ubuntu Server Set up and Configuration </a>
+## 1.<a href="Ubuntu Server/Ubuntu Server Guide.md"> Ubuntu Server Set up and Configuration </a>
