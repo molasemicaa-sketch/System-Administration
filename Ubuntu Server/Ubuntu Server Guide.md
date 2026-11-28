@@ -47,11 +47,11 @@ If you see an option called Unattended Installation, you can disable it for this
 ### go to storage > Controller: IDE > Right click Disk icon containing your ISO file> Remove 
 ## 9.Run machine again and it shall bring you to log-in screen, enter credentials. YOU MUST SEE A SUCCESS SCREEN
 ## 10. enter these commands:
-    sudo apt update <i>update packages</i>
-    sudo apt upgrade <i>upgrade packages </i>
-    lsb_release -a   <i> Check your linux version</i>
-    ip addr <i>check internet connection, look for ‘enp0s3’, and ip address, something like ‘10.0.2.15’.</i>
-    ping -c 4 google.com <i>check if internet works</i>
+    sudo apt update *update packages*
+    sudo apt upgrade *upgrade packages*
+    lsb_release -a    *Check your linux version*
+    ip addr *check internet connection, look for ‘enp0s3’, and ip address, something like ‘10.0.2.15’.*
+    ping -c 4 google.com *check if internet works*
 
 
 
