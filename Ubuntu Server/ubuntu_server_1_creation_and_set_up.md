@@ -95,3 +95,5 @@ Run the VM and follow these steps:
   ping -c 4 google.com
   ```
   If successful, you will see 4 ICMP replies with response times.
+
+Download the .docx file <a href="https://drive.google.com/drive/folders/1awBPssiAnnah1ZTO_9xbZDXFaXkG6hIN?usp=sharing">here</a>
