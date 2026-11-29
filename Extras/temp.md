@@ -3,3 +3,17 @@
   Get-ADUser Administrator -Properties Enabled,LockedOut,PasswordLastSet |
   Format-List Name,Enabled,LockedOut,PasswordLastSet
    ```
+  ```text
+  Expected output:
+    Enabled          : True
+   LockedOut        : False
+   ```
+## if admin credentials rejected
+  ```powershell
+   Get-ADUser Administrator -Properties Enabled,LockedOut,PasswordLastSet |
+   Format-List Name,Enabled,LockedOut,PasswordLastSet
+   ```
+## switch to admin inside a user's account in cmd 
+   ```cmd
+   runas /user:HUSHANDHASHED\Administrator cmd.exe
+   ```
