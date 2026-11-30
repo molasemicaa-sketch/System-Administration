@@ -2,7 +2,7 @@
 
 This guide outlines the process for creating departmental shared folders on a Windows Server (`DC01`) and securing them using Active Directory groups (following the AGDLP principle) and NTFS permissions via PowerShell.
 
-Before proceeding make sure that you performed <a href="b.configuring_client01_olivia.md"> these configurations </a>
+Before proceeding make sure that you performed <a href="CLIENT01/b. configuring_client01_olivia.md"> these configurations </a>
 
 ---
 
