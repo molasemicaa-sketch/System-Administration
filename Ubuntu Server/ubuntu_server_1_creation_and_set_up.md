@@ -38,7 +38,7 @@ Before creating the VM, organize where VirtualBox stores your virtual machines:
 | **Type** | Linux |
 | **Version** | Ubuntu (64-bit) |
 
-3. If you see an option called **Proceed with Unattended Installation**, disable (uncheck) it for this first installation. *(Why? We want to learn how to manually install Ubuntu instead of having VirtualBox automatically configure it.)*
+3. Check **Proceed with Unattended Installation** option
 4. Click **Next**.
 
 ### Step 3: Configure RAM and CPU
